@@ -6,10 +6,10 @@
    ```
 2. Run the container:
    ```bash
-   docker run -p 3000:3000 bitcoin-price-api
+   docker run -p 3000:3000 bitcoin-price
    ```
 
 ## API Endpoint
-- `GET /current-price` — Returns the current Bitcoin price.
+- `GET /api/current-price` — Returns the current Bitcoin price.
 
 
